@@ -37,7 +37,7 @@ else:
     for entry in reversed(new_entries):
         toot = (
             "New post on the Library Technology at Kingsborough blog:\n\n"
-            f"{entry['title']}\n{entry['link']}"
+            f"{entry['title']}\n{entry['link']}\n\n#libraries"
         )
         print(toot)
         mastodon.toot(toot)
